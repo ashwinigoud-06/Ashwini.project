@@ -1,0 +1,240 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+/* Header Section - Dark Theme */
+header {
+    background-color: hsl(326, 87%, 69%); /* dark header background */
+    color: #ffffff;
+    padding: 15px 0;
+    position: sticky; /* stays on top when scrolling */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(243, 8, 114, 0.923); /* subtle shadow */
+}
+
+/* Logo / Site Name */
+header h1 {
+    display: inline-block;
+    margin: 0;
+    padding-left: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation */
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 25px;
+}
+
+header nav ul li a {
+    color: #fff; /* white text */
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s; /* smooth hover */
+}
+
+/* Hover Effect */
+header nav ul li a:hover {
+    color: #4CAF50; /* green highlight on hover */
+    text-decoration: underline;
+}
+
+/* Responsive Header for Mobile */
+@media (max-width: 768px) {
+    header nav {
+        float: none;
+        text-align: center;
+        margin-top: 10px;
+    }
+    header nav ul {
+        flex-direction: column;
+    }
+    header nav ul li {
+        margin: 10px 0;
+    }
+}
+
+/* Hero Section */
+
+/* Hero Section with Background Image & Dark Overlay */
+.hero {
+    background: url("https://slideuplift.com/wp-content/uploads/2024/04/ItemID-11321-Light-blue-graduation-caps-and-twinkles-background-image-16x9-2.jpg?_t=1716987773") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed; /* Parallax effect */
+    height: 100vh; /* Full viewport height */
+    position: relative;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.6); /* Dark overlay for readability */
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.hero .btn {
+    background: #4CAF50;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.hero .btn:hover {
+    background: #45a049;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero h2 { font-size: 36px; }
+    .hero p { font-size: 16px; }
+}
+
+/* Courses Section */
+.courses { padding: 50px 0; text-align: center; }
+.courses h2 { margin-bottom: 40px; }
+.course-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+.course-card {
+    background: #fff; width: 250px; padding: 15px; border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.course-card img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+
+/* Speciality Section */
+.speciality { padding: 50px 0; text-align: center; background: #eee; }
+.speciality h2 { margin-bottom: 40px; }
+.speciality-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+.speciality-card {
+    background: #fff; padding: 15px; width: 200px; border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.speciality-card img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+
+/* About Section */
+
+/* About Details Section */
+.about-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: -60px; /* overlap hero for style */
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 350px; /* medium size */
+    max-width: 90%; /* responsive */
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    transition: transform 0.3s;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-details {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-image img { width: 80%; margin-bottom: 20px; } /* responsive medium */
+}
+
+/* Contact & Booking Forms */
+.contact, .booking { padding: 50px 0; text-align: center; background: #f2f2f2; }
+.contact h2, .booking h2 { margin-bottom: 30px; }
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, select, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+button {
+    background: #4CAF50;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover { background: #45a049; }
+
+/* Footer */
+
+footer {
+    background-color: #6d7b86; /* almost black */
+    color: hwb(318 83% 12%);               /* white text */
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .course-list, .speciality-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    header nav { float: none; text-align: center; margin-top: 10px; }
+    header nav ul { flex-direction: column; }
+    header nav ul li { margin: 10px 0; }
+    .hero h2 { font-size: 36px; }
+    .hero p { font-size: 16px; }
+}
